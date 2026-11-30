@@ -90,7 +90,7 @@ For business inquiries and further information, visit our official website.
 
 🌐 Website: https://hitsolz.com/
 
-💻 GitHub: https://github.com/YOUR-ORGANIZATION
+💻 GitHub: https://github.com/hitsolutions-soft
 
 📧 Email: info@hitsolz.com
 
