@@ -11,7 +11,7 @@
   <a href="https://hitsolz.com/">
     <img src="https://img.shields.io/badge/WEBSITE-hitsolz.com-0D7377?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website"/>
   </a>
-  <a href="https://github.com/YOUR-ORGANIZATION">
+  <a href="https://github.com/hitsolutions-soft">
     <img src="https://img.shields.io/badge/GITHUB-Explore%20Our%20Work-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Organization"/>
   </a>
 </p>
